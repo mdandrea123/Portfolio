@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Library ABFT | Michael Dandrea</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Michael Dandrea</a>
+            <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1>Matrix Library with Algorithm-Based Fault Tolerance (ABFT)</h1>
+            <p>Implementation of fault-tolerant matrix operations using Algorithm-Based Fault Tolerance techniques for error detection and correction.</p>
+
+            <section class="project-details">
+                <h2>Overview</h2>
+                <p>This project develops a matrix library that incorporates ABFT techniques to detect and correct errors in matrix computations, ensuring reliable results even in the presence of hardware faults or data corruption.</p>
+
+                <h2>ABFT Techniques Implemented</h2>
+                <ul>
+                    <li><strong>Checksum Encoding</strong> - Adding redundant checksum rows/columns for error detection</li>
+                    <li><strong>Error Detection</strong> - Algorithms to identify corrupted data</li>
+                    <li><strong>Error Correction</strong> - Methods to recover original data from faulty computations</li>
+                </ul>
+
+                <h2>Matrix Operations</h2>
+                <ul>
+                    <li><strong>Addition (add_data_2d.c)</strong> - Fault-tolerant matrix addition</li>
+                    <li><strong>Multiplication (mul_data_2d.c)</strong> - Fault-tolerant matrix multiplication</li>
+                    <li><strong>Checksum Operations</strong> - Row and column checksum calculations</li>
+                    <li><strong>Data Corruption Simulation</strong> - Testing fault tolerance under artificial faults</li>
+                </ul>
+
+                <h2>Testing & Validation</h2>
+                <p>Includes comprehensive testing scripts and utilities for validating ABFT implementations, including fault injection and correction verification.</p>
+
+                <h2>Skills Demonstrated</h2>
+                <p>C programming, algorithm design, fault tolerance techniques, numerical computing, error detection and correction, and software reliability engineering.</p>
+
+                <h2>Project Report</h2>
+                <p>Download the full project report for detailed implementation details, algorithms, and testing results.</p>
+                <a class="button primary" href="abft-report.pdf" download>Download Report PDF</a>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p><a href="projects.html">Back to projects</a></p>
+            <p>&copy; 2026 Michael Dandrea</p>
+        </div>
+    </footer>
+</body>
+</html>

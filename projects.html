@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Michael Dandrea</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Michael Dandrea</a>
+            <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1>Projects</h1>
+            <p>Academic and personal projects that demonstrate problem solving, teamwork, and software craftsmanship.</p>
+            <div class="project-list">
+                <section class="project-section">
+                    <h2>Academic Projects</h2>
+                    <article class="project-detail">
+                        <h3><a href="course-registration.html">Course Registration API</a></h3>
+                        <p>Designed and implemented a server that manages course enrollment using Go, REST endpoints, and SQL-based persistence. The API includes validation, conflict detection, and course search capabilities.</p>
+                        <p class="project-meta">Tech: Go, REST, SQL, Git</p>
+                    </article>
+                    <article class="project-detail">
+                        <h3><a href="stencil-computation.html">2D Stencil Computation Analysis</a></h3>
+                        <p>Implemented and analyzed parallel computing approaches for 2D stencil computations, including OpenMP, Pthreads, MPI, and hybrid MPI+OpenMP implementations. Conducted performance analysis and visualization of results.</p>
+                        <p class="project-meta">Tech: C, OpenMP, MPI, Pthreads, Python</p>
+                    </article>
+                    <article class="project-detail">
+                        <h3><a href="abft-matrix.html">Matrix Library with Algorithm-Based Fault Tolerance (ABFT)</a></h3>
+                        <p>Developed a fault-tolerant matrix library implementing ABFT techniques for error detection and correction in matrix operations, including addition, multiplication, and checksum verification.</p>
+                        <p class="project-meta">Tech: C, Python</p>
+                    </article>
+                </section>
+
+                <section class="project-section">
+                    <h2>Personal Projects</h2>
+                    <article class="project-detail">
+                        <h3><a href="portfolio-project.html">Personal Portfolio</a></h3>
+                        <p>Created this portfolio site as a clean, mobile-friendly showcase of my work, skills, and contact information.</p>
+                        <p class="project-meta">Tech: HTML, CSS, JavaScript</p>
+                    </article>
+                    <article class="project-detail">
+                        <h3>Personal Practice Tasks</h3>
+                        <p>Completed various coding challenges and practice projects on GitHub, including algorithm implementations, web development exercises, and software tooling.</p>
+                        <p class="project-meta">Tech: Python, JavaScript, Git</p>
+                    </article>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p><a href="index.html">Back to home</a></p>
+            <p>&copy; 2026 Michael Dandrea</p>
+        </div>
+    </footer>
+</body>
+</html>

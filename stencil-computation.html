@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Stencil Computation Analysis | Michael Dandrea</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Michael Dandrea</a>
+            <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1>2D Stencil Computation Analysis</h1>
+            <p>A comprehensive analysis of parallel computing techniques for 2D stencil computations, comparing serial, OpenMP, Pthreads, MPI, and hybrid implementations.</p>
+
+            <section class="project-details">
+                <h2>Overview</h2>
+                <p>This project implements and benchmarks different parallelization strategies for 2D stencil computations, which are common in scientific computing applications like heat diffusion simulations and image processing.</p>
+
+                <h2>Implementations</h2>
+                <ul>
+                    <li><strong>Serial (stencil-2d.c)</strong> - Baseline sequential implementation</li>
+                    <li><strong>OpenMP (omp-stencil-2d.c)</strong> - Shared memory parallelism</li>
+                    <li><strong>Pthreads (pth-stencil-2d.c)</strong> - POSIX threads implementation</li>
+                    <li><strong>MPI (mpi-stencil-2d.c)</strong> - Distributed memory parallelism</li>
+                    <li><strong>Hybrid MPI+OpenMP (mpi-omp-stencil-2d.c)</strong> - Combined approach</li>
+                </ul>
+
+                <h2>Analysis & Visualization</h2>
+                <p>Conducted performance analysis comparing execution times across different implementations and problem sizes. Generated visualizations using Python scripts to analyze scaling behavior and identify optimal parallelization strategies.</p>
+
+                <h2>Key Components</h2>
+                <ul>
+                    <li>Custom barrier implementation for synchronization</li>
+                    <li>Timing utilities for performance measurement</li>
+                    <li>Data generation and validation scripts</li>
+                    <li>SLURM job submission scripts for cluster execution</li>
+                    <li>Python plotting scripts for result visualization</li>
+                </ul>
+
+                <h2>Skills Demonstrated</h2>
+                <p>Parallel programming, high-performance computing, MPI, OpenMP, Pthreads, performance analysis, scientific computing, and cluster computing.</p>
+
+                <h2>Project Report</h2>
+                <p>Download the full project report for detailed analysis, methodology, and results.</p>
+                <a class="button primary" href="stencil-report.pdf" download>Download Report PDF</a>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p><a href="projects.html">Back to projects</a></p>
+            <p>&copy; 2026 Michael Dandrea</p>
+        </div>
+    </footer>
+</body>
+</html>
