@@ -16,7 +16,7 @@ The website is designed to showcase professional experience, technical skills, p
 
 ## Hosting
 
-This site is hosted on GitHub Pages.
+This site is hosted on GitHub Pages at https://mdandrea123.github.io.
 
 ## Local Preview
 
