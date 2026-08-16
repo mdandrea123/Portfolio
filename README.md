@@ -25,7 +25,7 @@ To preview the site locally, open the HTML files in your browser or use a local 
 Example using Python:
 
 ```powershell
-cd "c:\Users\madmi\OneDrive\Desktop\Git Repos\Portfolio"
+cd "c:\Users\user1\Desktop\Git Repos\Portfolio"
 python -m http.server 8000
 ```
 
