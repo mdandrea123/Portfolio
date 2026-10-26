@@ -263,6 +263,62 @@ a:hover {
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 }
 
+.certification-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.certification-card {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.certification-card:hover {
+    transform: translateY(-3px);
+    border-color: #a5b4fc;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+}
+
+.certification-label {
+    margin: 0 0 0.5rem;
+    color: #475569;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.certification-card h2 {
+    margin-bottom: 1rem;
+}
+
+.certification-details {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+}
+
+.certification-details div {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 0.75rem;
+}
+
+.certification-details dt {
+    color: #64748b;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.certification-details dd {
+    margin: 0.15rem 0 0;
+}
+
 .project-section {
     margin-bottom: 3rem;
 }
